@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Network</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Social Network Application</h1>
+        
+        <!-- Register User Section -->
+        <section class="card">
+            <h2>Register User</h2>
+            <form id="registerForm">
+                <input type="text" id="regUsername" placeholder="Username" required>
+                <input type="email" id="regEmail" placeholder="Email" required>
+                <button type="submit">Register</button>
+            </form>
+            <div id="registerResult" class="result"></div>
+        </section>
+
+        <!-- Add Friend Section -->
+        <section class="card">
+            <h2>Add Friend</h2>
+            <form id="addFriendForm">
+                <input type="text" id="username" placeholder="Your Username" required>
+                <input type="text" id="friendUsername" placeholder="Friend's Username" required>
+                <button type="submit">Add Friend</button>
+            </form>
+            <div id="addFriendResult" class="result"></div>
+        </section>
+
+        <!-- View Friends Section -->
+        <section class="card">
+            <h2>View Friends</h2>
+            <form id="viewFriendsForm">
+                <input type="text" id="viewUsername" placeholder="Username" required>
+                <button type="submit">View Friends</button>
+            </form>
+            <div id="friendsResult" class="result"></div>
+        </section>
+
+        <!-- Mutual Friends Section -->
+        <section class="card">
+            <h2>View Mutual Friends</h2>
+            <form id="mutualFriendsForm">
+                <input type="text" id="user1" placeholder="First Username" required>
+                <input type="text" id="user2" placeholder="Second Username" required>
+                <button type="submit">Find Mutual Friends</button>
+            </form>
+            <div id="mutualResult" class="result"></div>
+        </section>
+
+        <!-- All Users Section -->
+        <section class="card">
+            <h2>All Users</h2>
+            <button id="viewAllUsers">View All Users</button>
+            <div id="allUsersResult" class="result"></div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

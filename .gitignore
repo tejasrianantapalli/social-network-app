@@ -1,0 +1,14 @@
+# Java
+target/
+*.class
+
+# Maven
+.mvn/
+!.mvn/wrapper/maven-wrapper.jar
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
